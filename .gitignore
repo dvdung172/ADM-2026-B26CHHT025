@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.pem
+lake/
+models/
+stream/
+checkpoints/
+
+.python/
+.java/
+
+.DS_Store
+.serena/
