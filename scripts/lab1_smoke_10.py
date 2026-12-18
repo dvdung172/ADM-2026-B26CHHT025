@@ -12,7 +12,7 @@ try:
     result = {'spark_version': spark.version, 'python': platform.python_version(),
               'master': spark.sparkContext.master, 'rows': df.count(),
               'partitions': df.rdd.getNumPartitions(), 'groups': summary}
-    outfile = ROOT / 'reports' / 'lab1/lab1_10_groups.json'
+    outfile = ROOT / 'reports' / 'lab1' / 'lab1_10_groups.json'
     outfile.write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding='utf-8')
     print(json.dumps(result, indent=2, ensure_ascii=False))
     assert result['rows'] == 10000 and len(result['groups']) == 10
